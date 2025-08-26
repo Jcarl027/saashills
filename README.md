@@ -24,9 +24,10 @@ Installation
 Clone the repository:
 
 Bash
-
+```
 git clone https://github.com/Jcarl027/saas-hills.git
 cd saas-hills
+```
 Open the index.html file in your preferred web browser to view the site.
 
 🛠️ Usage
@@ -36,10 +37,11 @@ Submitting the Form: Fill out the contact form at the bottom of the page and cli
 
 📝 Project Structure
 The project has a clean and simple file structure:
-
+```
 saas-hills/
 │
 ├─ index.html          # Main landing page
 ├─ assets/
 │  └─ GeneralProject/  # All images used in the site
 ├─ README.md           # Project documentation
+```
