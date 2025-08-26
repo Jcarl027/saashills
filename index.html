@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SAAS HILLS</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    [x-cloak] { display: none; }
+  </style>
+</head>
+<body class="font-sans text-gray-800">
+
+<section class="bg-cover bg-center min-h-screen flex flex-col justify-center items-center text-center px-6 relative"
+         style="background-image: url('assets/GeneralProject/Saas%20Hills_Arrival_lobby_4k_2.jpg');">
+  <div class="absolute inset-0 bg-black/30"></div>
+  <div class="relative z-10 max-w-3xl px-6">
+    <h1 class="text-5xl md:text-6xl font-serif font-light text-white tracking-wide">SAAS HILLS</h1>
+    <p class="text-lg md:text-xl text-white italic mt-3 font-light tracking-wide">
+      Inspired by natural desert rock formations, this development features a curved design that harmonizes with natural airflow, creating a sense of openness.
+    </p>
+    <p class="text-lg md:text-sm text-gray-100 italic mt-3 font-light tracking-wide">Curved by</p>
+    <p class="text-2xl md:text-2xl text-white mt-2 font-serif font-light tracking-wide">THE RHYTHM OF LIFE</p>
+    <p class="text-lg md:text-xl text-gray-200 mt-8 font-light">Discover your ideal property today</p>
+    <a href="#lead-form" 
+       class="mt-8 inline-block bg-blue-600 hover:bg-blue-700 text-white px-8 py-4 rounded-2xl font-medium shadow-md tracking-wide transition-all duration-300">
+      Get Started
+    </a>
+  </div>
+</section>
+
+<section class="py-16 px-6 bg-blue-50 text-center">
+  <h2 class="text-3xl font-bold mb-8">Why Choose Our Property?</h2>
+  <div class="grid md:grid-cols-3 gap-8 max-w-6xl mx-auto">
+
+    <!-- Tile 1 -->
+    <div class="p-6 bg-white rounded-2xl shadow hover:shadow-lg transition">
+      <img src="assets/GeneralProject/CGI-01_HERO-A_highres_01.jpg" alt="Prime Location" class="mx-auto h-80 mb-4">
+      <h3 class="font-semibold text-lg mb-2 psilink">Prime Location</h3>
+      <p>Nestled within Dubai Science Park, offering seamless access to the city’s most iconic landmarks and vibrant business and leisure hubs.</p>
+      <button class="mt-4 text-blue-600 font-semibold hover:underline">Show more</button>
+    </div>
+
+    <!-- Tile 2 -->
+    <div class="p-6 bg-white rounded-2xl shadow hover:shadow-lg transition">
+      <img src="assets/GeneralProject/CGI-18_GAMES_LOUNGE_highres_01.jpg" alt="Modern Amenities" class="mx-auto h-36 w-64 mb-4">
+      <img src="assets/GeneralProject/Climbing%20Wall_page-0001.jpg" alt="Modern Amenities" class="mx-auto h-36 w-64 mb-4 mt-8">
+      <h3 class="font-semibold text-lg mb-2 psilink">Modern Amenities</h3>
+      <p>Featuring state-of-the-art amenities—gyms, lounges, pools, children’s areas, and more — designed for seamless business and leisure living.</p>
+      <button class="mt-4 text-blue-600 font-semibold hover:underline">Show more</button>
+    </div>
+
+    <!-- Tile 3 -->
+    <div class="p-6 bg-white rounded-2xl shadow hover:shadow-lg transition">
+      <img src="assets/GeneralProject/Saas%20Hills_Arrival_Sky%20Villa_1.jpg" alt="Flexible Spaces" class="mx-auto h-80 w-64 mb-4">
+      <h3 class="font-semibold text-lg mb-2 psilink">Luxurious Living</h3>
+      <p>Experience stunning views from fully furnished studios, 1, 2, and 3-bedrooms, and exclusive sky villas designed to suit your every needs.</p>
+      <button class="mt-4 text-blue-600 font-semibold hover:underline">Show more</button>
+    </div>
+
+  </div>
+</section>
+
+<!-- Payment Plans Section -->
+<section class="py-8 px-6 bg-gradient-to-b from-blue-600 to-blue-300 text-center text-white">
+  <div class="max-w-4xl mx-auto">
+    <h2 class="text-2xl font-serif font-light mb-8">Flexible <span class="font-bold">PAYMENT PLANS</span></h2>
+    
+    <div class="text-xl md:text-xl font-semibold space-y-2">
+      <p>40% - 60%</p>
+      <p>50% - 50%</p>
+      <p>60% - 40%</p>
+    </div>
+
+    <div class="mt-6 text-sm md:text-base italic">
+      <p>*4% Registration transfer fee at SPA Signing</p>
+      <p>**Anticipated handover by Q4 2027</p>
+    </div>
+  </div>
+</section>
+
+<section id="lead-form" 
+         class="py-16 px-6 bg-cover bg-center bg-no-repeat relative" 
+         style="background-image: url('assets/GeneralProject/Saas%20Hills_Arrival_lobby_4k_3.jpg');">
+  <div class="bg-black/50 p-10 rounded-2xl max-w-2xl mx-auto">
+    <h2 class="text-3xl font-bold text-center text-white mb-6">Book your free tour today!</h2>
+    <form id="contact-form" action="https://formspree.io/f/xnnbarne" method="POST" class="space-y-4">
+      <input type="text" name="name" required placeholder="Full Name" 
+             class="w-full p-3 border rounded-xl focus:outline-none focus:ring focus:ring-blue-300">
+      <input type="email" name="email" required placeholder="Email" 
+             class="w-full p-3 border rounded-xl focus:outline-none focus:ring focus:ring-blue-300">
+      <input type="tel" name="phone" placeholder="Phone" 
+             pattern="^\+?[0-9]{7,15}$"
+             title="Enter a valid phone number with country code, e.g., +971501234567"
+             class="w-full p-3 border rounded-xl focus:outline-none focus:ring focus:ring-blue-300" required
+             oninput="this.value = this.value.replace(/[^0-9+]/g,'');">
+      <input type="text" name="company" placeholder="Company" 
+             class="w-full p-3 border rounded-xl focus:outline-none focus:ring focus:ring-blue-300">
+
+      <!-- New Dropdown -->
+      <select name="property_type" required
+              class="w-full p-3 border rounded-xl focus:outline-none focus:ring focus:ring-blue-300">
+        <option value="" disabled selected>Select Property Type</option>
+        <option value="Studio">Studio</option>
+        <option value="1 Bedroom">1 Bedroom</option>
+        <option value="2 Bedroom">2 Bedroom</option>
+        <option value="3 Bedroom">3 Bedroom</option>
+        <option value="Sky Villas">Sky Villas</option>
+      </select>
+
+      <button type="submit" 
+              class="w-full bg-blue-600 hover:bg-blue-700 text-white py-3 rounded-xl font-semibold shadow-md transition">
+        Reserve your spot
+      </button>
+    </form>
+  </div>
+
+  <div id="toast"
+       class="hidden fixed bottom-5 left-1/2 transform -translate-x-1/2 px-4 py-3 rounded-lg shadow-lg transition-opacity duration-500 opacity-0 bg-green-600 text-white max-w-xs text-center z-50">
+    Thank you! Your message has been sent.
+  </div>
+</section>
+
+<!-- Lightbox Modal -->
+<div id="lightboxModal" class="fixed inset-0 bg-black/90 hidden items-center justify-center z-50 p-4">
+  <button onclick="closeLightbox()" 
+          class="absolute top-4 right-6 text-white text-4xl font-bold">&times;</button>
+  <div class="relative w-full max-w-5xl flex flex-col items-center">
+    <img id="lightboxImage" src="" class="max-h-[80vh] mx-auto object-contain rounded-lg shadow-lg">
+    <div class="flex justify-between w-full mt-4 px-6">
+      <button onclick="prevImage()" class="text-white text-3xl">&#10094;</button>
+      <button onclick="nextImage()" class="text-white text-3xl">&#10095;</button>
+    </div>
+  </div>
+</div>
+
+<!-- Footer -->
+<footer class="bg-gray-400 text-white py-6">
+  <div class="max-w-6xl mx-auto text-center">
+    <p class="text-sm">&copy; 2025 SAAS HILLS. All rights reserved.</p>
+  </div>
+</footer>
+
+<script>
+  const galleries = {
+    1: [
+      'assets/GeneralProject/CGI-01_HERO-A_highres_01.jpg',
+      'assets/GeneralProject/CGI-02_HERO-B_highres_01.jpg',
+      'assets/GeneralProject/CGI-03_ENTRANCE_highres_01.jpg',
+      'assets/GeneralProject/SH0300_PODIUM_00060.jpg',
+      'assets/GeneralProject/SH0310_PODIUM_00023.jpg',
+      'assets/GeneralProject/CGI-04_HOVER_highres_01.jpg',
+      'assets/GeneralProject/CGI-07_BALCONY_highres_01.jpg',
+      'assets/GeneralProject/Saas%20Hills_Arrival_podium_4k_1.jpg',
+      'assets/GeneralProject/Saas%20Hills_Arrival_podium_4k_2.jpg',
+      'assets/GeneralProject/Saas%20Hills_Arrival_podium_4k_3.jpg',
+      'assets/GeneralProject/Saas%20Hills_Arrival_podium_4k_4.jpg'
+    ],
+    2: [
+      'assets/GeneralProject/CGI-18_GAMES_LOUNGE_highres_01.jpg',
+      'assets/GeneralProject/Climbing%20Wall_page-0001.jpg',
+      'assets/GeneralProject/CGI-16_CINEMA_highres_01.jpg',
+      'assets/GeneralProject/CGI-24_SPA_highres_01.jpg',
+      'assets/GeneralProject/Kids%20Area%201_page-0001.jpg',
+      'assets/GeneralProject/Kids%20Area%202.jpg'
+    ],
+    3: [
+      'assets/GeneralProject/Saas%20Hills_Arrival_Sky%20Villa_1.jpg',
+      'assets/GeneralProject/Saas%20Hills_Arrival_Sky%20Villa_2.jpg',
+      'assets/GeneralProject/Saas%20Hills_Arrival_Sky%20Villa_3.jpg',
+      'assets/GeneralProject/Saas%20Hills_Arrival_Sky%20Villa_4.jpg',
+      'assets/GeneralProject/ARCILLA_SAAS%20HILLS_Sky%20Villa%201.jpg',
+      'assets/GeneralProject/ARCILLA_SAAS%20HILLS_Sky%20Villa%202.jpg',
+      'assets/GeneralProject/ARCILLA_SAAS%20HILLS_Sky%20Villa%203.jpg',
+      'assets/GeneralProject/ARCILLA_SAAS%20HILLS_Sky%20Villa%204.jpg',
+      'assets/GeneralProject/CGI-09_LIVING_highres_01.jpg',
+      'assets/GeneralProject/CGI-10_KITCHEN_highres_01.jpg',
+      'assets/GeneralProject/CGI-11_BEDROOM_highres_01.jpg'
+    ]
+  };
+
+  let currentGallery = [];
+  let currentIndex = 0;
+
+  function openLightbox(tileId, index = 0) {
+    currentGallery = galleries[tileId];
+    currentIndex = index;
+    document.getElementById('lightboxImage').src = currentGallery[currentIndex];
+    document.getElementById('lightboxModal').classList.remove('hidden');
+    document.getElementById('lightboxModal').classList.add('flex');
+  }
+
+  function closeLightbox() {
+    document.getElementById('lightboxModal').classList.add('hidden');
+    document.getElementById('lightboxModal').classList.remove('flex');
+  }
+
+  function nextImage() {
+    currentIndex = (currentIndex + 1) % currentGallery.length;
+    document.getElementById('lightboxImage').src = currentGallery[currentIndex];
+  }
+
+  function prevImage() {
+    currentIndex = (currentIndex - 1 + currentGallery.length) % currentGallery.length;
+    document.getElementById('lightboxImage').src = currentGallery[currentIndex];
+  }
+
+  document.addEventListener('keydown', e => {
+    if (e.key === 'Escape') closeLightbox();
+  });
+
+  document.getElementById('lightboxModal').addEventListener('click', e => {
+    if (e.target.id === 'lightboxModal') closeLightbox();
+  });
+
+  // Apply click listeners to images and "Show more" buttons
+  document.querySelectorAll('section.bg-blue-50 > div > div').forEach((tile, idx) => {
+    const imgs = tile.querySelectorAll('img');
+    const tileId = idx + 1;
+    imgs.forEach((img, i) => {
+      img.style.cursor = 'pointer';
+      img.onclick = () => openLightbox(tileId, i);
+    });
+    const showMoreBtn = tile.querySelector('button');
+    showMoreBtn.onclick = () => openLightbox(tileId, 0);
+  });
+
+  // Contact form toast
+  const form = document.getElementById("contact-form");
+  const toast = document.getElementById("toast");
+
+  form.addEventListener("submit", async (e) => {
+    e.preventDefault();
+    const formData = new FormData(form);
+    try {
+      const response = await fetch(form.action, {
+        method: "POST",
+        body: formData,
+        headers: { 'Accept': 'application/json' }
+      });
+      if (response.ok) {
+        form.reset();
+        showToast("Thank you! Your message has been sent.");
+      } else {
+        showToast("Oops! Something went wrong.", "red");
+      }
+    } catch (error) {
+      showToast("Error submitting the form.", "yellow");
+    }
+  });
+
+  function showToast(message, color = "green") {
+    toast.textContent = message;
+    toast.className = `fixed bottom-5 left-1/2 transform -translate-x-1/2 px-4 py-3 rounded-lg shadow-lg transition-opacity duration-500 opacity-0 bg-${color}-600 text-white max-w-xs text-center z-50`;
+    toast.classList.remove("hidden");
+    setTimeout(() => toast.classList.add("opacity-100"), 100);
+    setTimeout(() => toast.classList.remove("opacity-100"), 3000);
+    setTimeout(() => toast.classList.add("hidden"), 3500);
+  }
+</script>
+
+</body>
+</html>
